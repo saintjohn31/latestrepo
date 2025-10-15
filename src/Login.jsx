@@ -4,13 +4,10 @@ import LoginForm from './components/LoginForm';
 const Login = () => {
   const handleLogin = (credentials) => {
     console.log('Login successful:', credentials);
-    // Add your authentication logic here
-    // e.g., API call, state management, navigation, etc.
   };
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 flex items-center justify-center p-4 relative overflow-hidden">
-      {/* Animated Background Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-20 left-10 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
         <div className="absolute top-40 right-10 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
@@ -18,7 +15,7 @@ const Login = () => {
       </div>
       
       <LoginForm 
-        title="Welcome Back" 
+        title="Log In" 
         subtitle="Sign in to continue to your account"
         onSubmit={handleLogin}
       />
